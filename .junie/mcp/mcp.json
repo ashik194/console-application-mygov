@@ -1,0 +1,11 @@
+{
+    "mcpServers": {
+        "laravel-boost": {
+            "command": "C:\\Users\\ORANGEBD\\.config\\herd\\bin\\php84\\php.exe",
+            "args": [
+                "D:\\mygov_bangladesh\\mygov\\my-info-portal-idp\\artisan",
+                "boost:mcp"
+            ]
+        }
+    }
+}
